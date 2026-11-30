@@ -15,7 +15,7 @@ html.dys body{font-family:'Lexend',Verdana,sans-serif;letter-spacing:.035em;word
 html.hc{--paper:#fff;--ink:#000;--navy:#00183a;--line:#000;--muted:#1b1b1b;--carolina:#005a9c;--green:#006b3f;--red:#b00020}
 html.hc .chip,html.hc .slot,html.hc .opt,html.hc .panel{border-width:3px}
 html.rm *,html.rm *::before,html.rm *::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}}
+/* Motion is on for everyone unless the student turns on Calm mode in Settings. Never read the device's own reduce-motion flag: many school computers have it on, which froze the animations. */
 h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;color:var(--navy)}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:4px solid var(--gold);outline-offset:2px}
